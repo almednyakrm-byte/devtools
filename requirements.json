@@ -1,0 +1,48 @@
+{
+  "project_type": "dashboard",
+  "modules": [
+    "code_editor",
+    "debugger",
+    "console",
+    "project_manager",
+    "version_control"
+  ],
+  "pages": [
+    "home",
+    "project_list",
+    "project_details",
+    "code_editor",
+    "debugger",
+    "console",
+    "settings",
+    "login",
+    "register"
+  ],
+  "permissions": {
+    "guest": [
+      "home",
+      "login",
+      "register"
+    ],
+    "user": [
+      "home",
+      "project_list",
+      "project_details",
+      "code_editor",
+      "debugger",
+      "console",
+      "settings"
+    ],
+    "admin": [
+      "home",
+      "project_list",
+      "project_details",
+      "code_editor",
+      "debugger",
+      "console",
+      "settings",
+      "user_management",
+      "project_management"
+    ]
+  }
+}
